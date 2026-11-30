@@ -37,3 +37,6 @@ model.fit(x_train , y_train)
 pred = model.predict(x_test)
 print("Accuracy:",accuracy_score(y_test,pred))
 print(confusion_matrix(y_test,pred))
+import joblib
+joblib.dump(model,"whistle_model.pkl")
+print("model saved!")
