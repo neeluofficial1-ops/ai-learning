@@ -11,6 +11,7 @@ phrases = {
     "🏥 Doctor": "டாக்டரிடம் போக வேண்டும்",
     "🚻 Bathroom": "நான் பாத்ரூம் போக வேண்டும்",
     "😴 Thookam": "எனக்கு தூக்கம் வருகிறது",
+    "enna pnra":"enna pannara",
 }
 
 def speak(text):
